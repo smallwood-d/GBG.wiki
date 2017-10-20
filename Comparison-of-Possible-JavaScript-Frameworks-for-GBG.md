@@ -4,7 +4,7 @@ These are the candidate JavaScript frameworks that (supposedly) allow one to
 use web technologies to create desktop applications.
 
 1. [Electron](https://electron.atom.io/)
-2. [NW.js] (https://nwjs.io/). documentation can be found [here](http://docs.nwjs.io/en/latest/)
+2. [NW.js](https://nwjs.io/). Documentation can be found [here](http://docs.nwjs.io/en/latest/)
 
 # Criteria
 
