@@ -25,6 +25,53 @@ This list is copied from issue #14.
 
 # NW.js
 
-## Points
+## Maturity
+
+
+
+### Projects
+
+* [Light Table Editor](http://lighttable.com/)
+
+## Documentation
+
+I'm afraid that although introductory material will be easy to find,
+more advanced subject will not be easy to find or completely covered.
+
+As far as API reference go this is miles apart from what you can easily
+find on the web for Python or C/C++. I'm afraid some methods and details
+will be missing there.
+
+## Misc
 - NW.js ABI is _not_ compatible with native modules installed via ```npm install```
   (npm is the node.js package manager). I'm not really sure what 
+- NW.js patched chromium to allow node.js and chromium share state.
+
+# Electron
+
+## Maturity
+
+Electron is a younger project than NW.js but it was created
+by a member of the NW.js team so hopefully some lessons were
+applied. Also, it was much easier to find applications built
+with Electron than with NW.js.
+
+### Projects
+
+* [Atom Text Editor](https://atom.io). Created by GitHub which 
+  also created Electron.
+* [Visual Studio Code](https://code.visualstudio.com/). An IDE
+  created by Microsoft.
+* [GitHub Desktop](https://desktop.github.com/)
+* [GitKraken](https://www.gitkraken.com/) a GUI for git.
+
+## Documentation
+
+On the surface Electron's documentation seems to suffer from
+problems similar to those that NW.js suffers from. There is a
+tool to explore the API though which might help and overall the
+level of documentation seems better.
+
+# References
+* [NW.js book](https://livebook.manning.com/#!/book/cross-platform-desktop-applications/chapter-1/7)
+* [Electron vs. NW.js](http://tangiblejs.com/posts/nw-js-and-electron-compared-2016-edition)
