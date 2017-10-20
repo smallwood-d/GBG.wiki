@@ -27,8 +27,6 @@ This list is copied from issue #14.
 
 ## Maturity
 
-
-
 ### Projects
 
 * [Light Table Editor](http://lighttable.com/)
@@ -68,8 +66,9 @@ with Electron than with NW.js.
 ## Documentation
 
 On the surface Electron's documentation seems to suffer from
-problems similar to those that NW.js suffers from. There is a
-tool to explore the API though which might help and overall the
+problems similar to those that NW.js suffers from. 
+
+There is a tool to explore the API though which might help and overall the
 level of documentation seems better.
 
 # References
