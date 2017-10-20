@@ -14,3 +14,9 @@ This list is copied from issue #14.
 * Does it support the browser and creating applications?
 * What version of JS is supported?
 * What tools are available? IDEs? Debuggers?
+
+# NW.js
+
+## Cons
+- NW.js ABI is _not_ compatible with native modules installed via ```npm install```
+  (npm is the node.js package manager).
